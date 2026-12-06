@@ -51,18 +51,28 @@ export const register: Register = (on, options) => {
       }
     }
 
+    const isError = /^(Please|Failed|Request failed)/.test(message)
+
     return (
-      <Box flexDirection="column">
+      <Box flexDirection="column" padding="md" gap="md" width="100%">
+        <Text size="heading" weight="semibold">
+          Send your email
+        </Text>
         <Input
           key="email"
-          label="Email"
           placeholder="you@example.com"
           submitLabel="send"
           autoFocus
           onSubmit={submit}
         />
-        {message !== '' && <Text>{message}</Text>}
-        <Text dimColor>POST {url}</Text>
+        {message !== '' && (
+          <Text color={isError ? 'red' : 'green'} wrap="wrap">
+            {message}
+          </Text>
+        )}
+        <Text dimColor size="caption" wrap="truncate-middle">
+          POST {url}
+        </Text>
       </Box>
     )
   })
