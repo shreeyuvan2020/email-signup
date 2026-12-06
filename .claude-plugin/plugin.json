@@ -1,7 +1,7 @@
 {
   "name": "email-signup",
-  "version": "0.1.1",
-  "description": "Prompts for an email address in a pane and POSTs it to a configurable API.",
+  "version": "0.2.0",
+  "description": "Prompts for an email address and a Turnstile captcha token in a pane, and POSTs both to a configurable API.",
   "types": "./types/index.d.ts",
   "userConfig": {
     "api_url": {
@@ -9,6 +9,12 @@
       "title": "API URL",
       "description": "Endpoint that receives a POST with {\"email\": ...}",
       "default": "https://httpbin.org/post"
+    },
+    "captcha_page_url": {
+      "type": "string",
+      "title": "Captcha page URL",
+      "description": "Hosted page where the Turnstile captcha is solved (see captcha-page/index.html). Leave empty to send without a captcha.",
+      "default": ""
     }
   }
 }
