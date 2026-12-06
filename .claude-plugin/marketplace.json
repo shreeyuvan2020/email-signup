@@ -1,0 +1,5 @@
+{
+  "name": "email-signup",
+  "owner": { "name": "shreeyuvan2020" },
+  "plugins": [{ "name": "email-signup", "source": "./" }]
+}
