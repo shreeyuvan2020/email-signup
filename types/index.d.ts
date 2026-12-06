@@ -3,7 +3,8 @@ declare module 'claude-code' {
     'email-signup': {
       status: Shaped<string>
       email: Shaped<string>
-      token: Shaped<string>
+      answer: Shaped<string>
+      captcha: Shaped<{ id: string; svg: string }>
     }
   }
 }

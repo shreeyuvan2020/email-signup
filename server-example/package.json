@@ -1,0 +1,7 @@
+{
+  "name": "email-signup-example-server",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": { "svg-captcha": "1.4.0" }
+}
